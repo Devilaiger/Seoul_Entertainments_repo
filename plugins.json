@@ -427,5 +427,26 @@
     ],
     "description": "Stream movies and series from Cocoflix",
     "iconUrl": "https://raw.githubusercontent.com/Devilaiger/Korean_insta/main/Server_for_Korean_insta/CocoflixProvider/logo.png"
+  },
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Devilaiger/Seoul_Entertainments_repo",
+    "url": "https://raw.githubusercontent.com/Devilaiger/Seoul_Entertainments_repo/builds/HDPlay4uProvider.cs3",
+    "name": "HDPlay4uProvider",
+    "internalName": "HDPlay4uProvider",
+    "fileSize": 37939,
+    "fileHash": "sha256-7c15e6f2821225fbe7ef57127d56151d29105f4f66d1714d5309515975337f23",
+    "version": 2,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "SeoulEntertainment"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "description": "HDPlay4u Movies and Series (Multi-Audio & Multi-Quality HLS)",
+    "iconUrl": "https://hdplay4u.tv/hdplay4u-apple-touch.png"
   }
 ]
